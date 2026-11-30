@@ -4,4 +4,4 @@ if age < 18:
 elif 18 <= age < 65 :
     print(f"Your age is , {age} you're an adult.")
 else :
-    print(f"Your age is , {age} you're a senior. ")
+    print(f"Your age is, {age} you're a senior. ")
