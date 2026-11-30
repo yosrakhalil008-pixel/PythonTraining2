@@ -34,7 +34,7 @@ dic_example = {
 age = dic_example.get("age")
 
 #לך לדיקשנרי תמצא את age1 אם לא מצאת אז תוציא לי 20 באופין מיידי
-age_1=dic_example.get("age1" , 20)
+age_1=dic_example.get("age2" , 20)
 
 #עוד דרך לפנות לדיקשנרי להוציא ערך
 age_2=dic_example["age"]
