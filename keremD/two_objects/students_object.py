@@ -1,16 +1,9 @@
-class Student :
-    def __init__(self, age, name):
+class Student:
+    def __init__(self, name , age):
         self.name = name
         self.age = age
-        print(f"name is {name} , age is {age}")
 
-
-    def avg_grade(self, grades):
-         if not grades:
-             return 0
-         total_sum = sum(grades)
-         avg = total_sum / len(grades)
-         print(f"The average is {avg}")
-         return avg
-
-    def 
+    def average_grade(self , name , grades):
+        average = sum(grades) / len(grades)
+        print(f"The average grade for {name} is {average}")
+        return average
