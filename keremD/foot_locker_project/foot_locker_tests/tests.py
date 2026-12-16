@@ -2,7 +2,7 @@
 from keremD.foot_locker_project.foot_locker_pages.pages import FootLockerPage
 from keremD.foot_locker_project.foot_locker_pages.pages2 import FootLockerPage2
 from playwright_example.ebay_link_test import search_button
-
+#nothing
 
 class TestFootLocker:
         def test_cookies_button(self,setup_playwright):

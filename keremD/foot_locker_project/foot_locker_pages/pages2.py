@@ -1,4 +1,4 @@
-
+#page_2
 class FootLockerPage2:
     def __init__(self, page) -> None:
         self.page = page
